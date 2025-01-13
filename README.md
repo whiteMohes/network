@@ -1,4 +1,4 @@
-# Kiroshi
+# 1on1
 
 1. Download and unzip
 2. Insert resource and start
