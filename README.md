@@ -1,4 +1,4 @@
-# 1on1
+# network
 
 1. Download and unzip
 2. Insert resource and start
